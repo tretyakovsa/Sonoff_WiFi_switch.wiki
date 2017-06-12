@@ -1,1 +1,1 @@
-Welcome to the Sonoff_WiFi_switch wiki!
+# [Возможности page.htm?*](https://github.com/tretyakovsa/Sonoff_WiFi_switch/wiki/Возможности-page.htm%3F*)
