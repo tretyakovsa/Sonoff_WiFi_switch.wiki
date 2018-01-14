@@ -1,2 +1,4 @@
 # [Возможности page.htm?*](https://github.com/tretyakovsa/Sonoff_WiFi_switch/wiki/%D0%92%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8-page.htm%3F*)
 # [json файлы](https://github.com/tretyakovsa/Sonoff_WiFi_switch/wiki/json-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B)
+# [API состояния, события,действия*](https://github.com/tretyakovsa/Sonoff_WiFi_switch/wiki/API)
+
