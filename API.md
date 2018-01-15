@@ -17,6 +17,9 @@
 У каждого устройства существует свой файл сценария - scenary.save.txt
 Каждый сценарий состоит минимум из четырех строк:
 if voice = Включи_ночник
+
 then this rgb on
+
 then SonoffRF relay on 1
+
 id 196 
