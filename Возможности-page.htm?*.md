@@ -209,6 +209,8 @@
 ``` 
 ```"data":[507]``` точка, ```"points":30``` количество точек на графике, ```refresh":3000``` частота обновления графика, ```"title":"Analog (ADC/A0)"}``` название графика
 
+Подробней о всех возможностях здесь: https://www.youtube.com/watch?v=ooD_2luC4W4&t=19s&index=22&list=PL6NJTNxbvy-IPTDQk8XjTV41oRrFafrRi
+
 ### Картинки
 ```json
 {
