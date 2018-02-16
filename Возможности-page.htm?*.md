@@ -218,3 +218,26 @@
 "state": "http://www.privet.lv/images/moods/9.jpg"
 },
 ```
+
+### Подгруздка дополнительный json файлов
+```json
+{
+"type":"loadJson",
+"state":"vasja.json"
+},
+```
+Файл vasja.json
+```json
+{
+"json-vasja-json":[
+{
+"type":"link",
+"title":"TEST",
+"action":"/",
+"class":"btn btn-block btn-default"
+} 
+]
+}
+```
+Обратите внимание в данном случае в подгружаемом json файле, все блоки должны находится в "json-vasja-json":[] 
+Если json файл будет называться test123.json блоки должны находится в "json-test123-json":[] 
