@@ -23,17 +23,17 @@
 
 ## RF-LIVOLO 
 Примеры:
-- [http://ip/cmd?command=6400 0](#) Button 1
-- [http://ip/cmd?command=6400 96](#) Button 2
-- [http://ip/cmd?command=6400 120](#) Button 3
-- [http://ip/cmd?command=6400 24](#) Button 4
-- [http://ip/cmd?command=6400 80](#) Button 5
-- [http://ip/cmd?command=6400 48](#) Button 6
-- [http://ip/cmd?command=6400 108](#) Button 7
-- [http://ip/cmd?command=6400 12](#) Button 8
-- [http://ip/cmd?command=6400 72](#) Button 9
-- [http://ip/cmd?command=6400 40](#) Button 0
-- [http://ip/cmd?command=6400 106](#) All off
+- [http://ip/cmd?command=6400 0](#) Кнопка 1
+- [http://ip/cmd?command=6400 96](#) Кнопка 2
+- [http://ip/cmd?command=6400 120](#) Кнопка 3
+- [http://ip/cmd?command=6400 24](#) Кнопка 4
+- [http://ip/cmd?command=6400 80](#) Кнопка 5
+- [http://ip/cmd?command=6400 48](#) Кнопка 6
+- [http://ip/cmd?command=6400 108](#) Кнопка 7
+- [http://ip/cmd?command=6400 12](#) Кнопка 8
+- [http://ip/cmd?command=6400 72](#) Кнопка 9
+- [http://ip/cmd?command=6400 40](#) Кнопка 0
+- [http://ip/cmd?command=6400 106](#) Выключить все лампы
 
 
 ## IR-TRANSMITTER
