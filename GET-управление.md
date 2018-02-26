@@ -1,0 +1,46 @@
+# Многие модули управляются отправляя простые GET запросы
+
+## Relay
+Примеры:
+- [http://ip/cmd?command=relay on 1](#) Включить реле под номером 1
+- [http://ip/cmd?command=relay off 1](#) Выключить реле под номером 1
+- [http://ip/cmd?command=relay not 1](#) Переключить реле под номером 1
+
+
+## RGB (WS2811/WS2812/NeoPixel LEDs.)
+Примеры:
+- [http://ip/cmd?command=rgb on](#) Включить RGB
+- [http://ip/cmd?command=rgb on ff0000](#) Включить RGB, цвет
+- [http://ip/cmd?command=rgb on ff0000 100 255 9](#) Включить RGB, цвет, скорость, яркость, динамический режим
+- [http://ip/cmd?command=rgb not](#) Переключить RGB
+- [http://ip/cmd?command=rgb off](#) Выключить RGB
+
+
+## RF-TRANSMITTER
+Примеры:
+- [http://ip/cmd?command=rfsend 23422](#)
+
+
+## RF-LIVOLO 
+Примеры:
+- [http://ip/cmd?command=6400 0](#) Button 1
+- [http://ip/cmd?command=6400 96](#) Button 2
+- [http://ip/cmd?command=6400 120](#) Button 3
+- [http://ip/cmd?command=6400 24](#) Button 4
+- [http://ip/cmd?command=6400 80](#) Button 5
+- [http://ip/cmd?command=6400 48](#) Button 6
+- [http://ip/cmd?command=6400 108](#) Button 7
+- [http://ip/cmd?command=6400 12](#) Button 8
+- [http://ip/cmd?command=6400 72](#) Button 9
+- [http://ip/cmd?command=6400 40](#) Button 0
+- [http://ip/cmd?command=6400 106](#) All off
+
+
+## IR-TRANSMITTER
+Примеры:
+- [http://ip/cmd?command=irsend 23422](#)
+
+
+## Голосовое управление
+Примеры:
+- [http://ip/dusi?command=lamp_on](#)
