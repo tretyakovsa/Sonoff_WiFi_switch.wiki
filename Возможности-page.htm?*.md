@@ -140,7 +140,7 @@
 "https://github.com/renat2985/rgb/issues":"<b>RGB</b> (WS2811-12/NeoPixel)"
 }
 },
-```json
+```
 
 
 ### Чекбокс
