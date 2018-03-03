@@ -128,6 +128,21 @@
 
 Здесь мы так же можем использовать ```"action": ""``` который будит отправлять GET запрос после выбора элемента в списке.
 
+### Выпадающий список2
+```json
+{
+"type":"dropdown",
+"name":"help-url",
+"class":"btn btn-default",
+"title":{
+"#":"{{LangHelp}} <span class=\"caret\"></span>",
+"https://github.com/tretyakovsa/Sonoff_WiFi_switch/issues":"<b>Sonoff</b> (Relay)",
+"https://github.com/renat2985/rgb/issues":"<b>RGB</b> (WS2811-12/NeoPixel)"
+}
+},
+```json
+
+
 ### Чекбокс
 ```json
 {
