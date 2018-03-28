@@ -23,15 +23,15 @@
 
 ## RF-LIVOLO 
 Примеры:
-- [http://ip/cmd?command=6400 0](#) Кнопка 1
-- [http://ip/cmd?command=6400 96](#) Кнопка 2
-- [http://ip/cmd?command=6400 120](#) Кнопка 3
-- [http://ip/cmd?command=6400 24](#) Кнопка 4
-- [http://ip/cmd?command=6400 80](#) Кнопка 5
-- [http://ip/cmd?command=6400 48](#) Кнопка 6
-- [http://ip/cmd?command=6400 108](#) Кнопка 7
-- [http://ip/cmd?command=6400 12](#) Кнопка 8
-- [http://ip/cmd?command=6400 72](#) Кнопка 9
+- [http://ip/cmd?command=vlsend 6400 0](#) Кнопка 1
+- [http://ip/cmd?command=vlsend 6400 96](#) Кнопка 2
+- [http://ip/cmd?command=vlsend 6400 120](#) Кнопка 3
+- [http://ip/cmd?command=vlsend 6400 24](#) Кнопка 4
+- [http://ip/cmd?command=vlsend 6400 80](#) Кнопка 5
+- [http://ip/cmd?command=vlsend 6400 48](#) Кнопка 6
+- [http://ip/cmd?command=vlsend 6400 108](#) Кнопка 7
+- [http://ip/cmd?command=vlsend 6400 12](#) Кнопка 8
+- [http://ip/cmd?command=vlsend 6400 72](#) Кнопка 9
 - [http://ip/cmd?command=6400 40](#) Кнопка 0
 - [http://ip/cmd?command=6400 106](#) Выключить все лампы
 
@@ -44,3 +44,8 @@
 ## Голосовое управление
 Примеры:
 - [http://ip/dusi?command=lamp_on](#)
+
+
+## Buzzer
+Примеры:
+- [http://ip/cmd?command=tone 35000 1000](#) частота, длительность работы в мс.
