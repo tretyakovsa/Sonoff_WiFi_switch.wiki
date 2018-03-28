@@ -32,8 +32,8 @@
 - [http://ip/cmd?command=vlsend 6400 108](#) Кнопка 7
 - [http://ip/cmd?command=vlsend 6400 12](#) Кнопка 8
 - [http://ip/cmd?command=vlsend 6400 72](#) Кнопка 9
-- [http://ip/cmd?command=6400 40](#) Кнопка 0
-- [http://ip/cmd?command=6400 106](#) Выключить все лампы
+- [http://ip/cmd?command=vlsend 6400 40](#) Кнопка 0
+- [http://ip/cmd?command=vlsend 6400 106](#) Выключить все лампы
 
 
 ## IR-TRANSMITTER
