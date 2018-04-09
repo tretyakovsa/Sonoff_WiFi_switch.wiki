@@ -1,5 +1,7 @@
 # Возможности page.htm?*
 
+![](https://github.com/tretyakovsa/Sonoff_WiFi_switch/blob/09153997faf4803332067b032106da52a4254721/tutorial/id_block.png?raw=true)
+
 ### Нажав Ctrl+M вы сможете открыть редактор страницы, через который можете добавить, удалить или изменить нужные вам элементы.
 
 ### Основные настройки страницы
@@ -10,15 +12,12 @@
   "/lang/lang.{{lang}}.json",
   "/modules.json"
  ],
-"title": "",
 "class":"col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6",
 "content": []
 }
 ```
 
 ```"configs":```  - Конфигурационные файлы, их может быть любое количество. Их можно доставать на страницу используя такие ковычки {{}}, пример {{space}}
-
-```"title": "",``` - Заголовок страницы, который будет виден в title и в самом верху страницы.
 
 ```"class":"col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6",``` - В большой белый блок можно добавлять свои классы, можно использовать классы bootstrap.
 
