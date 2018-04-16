@@ -43,7 +43,7 @@
 
 ## Голосовое управление
 Примеры:
-- [http://ip/dusi?command=lamp_on](#)
+- [http://ip/voice?command=lamp_on](#)
 
 
 ## Buzzer
