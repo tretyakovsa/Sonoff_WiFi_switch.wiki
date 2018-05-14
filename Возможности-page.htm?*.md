@@ -196,8 +196,8 @@
 ```"state": "timer.save.json",``` путь к json файлу. Он должен быть примерно такого вида
 
 ```json
-[{"id":7397,"trigger":"on","module":"relay","day":"All","time":"16:11:00","work":0},
-{"id":5340,"trigger":"off","module":"relay","day":"All","time":"16:12:00","work":0}]
+{"test":[{"id":7397,"trigger":"on","module":"relay","day":"All","time":"16:11:00","work":0},
+{"id":5340,"trigger":"off","module":"relay","day":"All","time":"16:12:00","work":0}]}
 ```
 
 ```json
