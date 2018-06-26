@@ -3,17 +3,20 @@
 ## Relay
 Примеры:
 - [http://ip/cmd?command=relay on 1](#) Включить реле под номером 1
+- [http://ip/cmd?command=relay on 1 60](#) Включить реле под номером 1 на 60 секунд
 - [http://ip/cmd?command=relay off 1](#) Выключить реле под номером 1
+- [http://ip/cmd?command=relay off 1 60 ](#) Выключить реле под номером 1 на 60 секунд
 - [http://ip/cmd?command=relay not 1](#) Переключить реле под номером 1
-
 
 ## RGB (WS2811/WS2812/NeoPixel LEDs.)
 Примеры:
 - [http://ip/cmd?command=rgb on](#) Включить RGB
-- [http://ip/cmd?command=rgb on ff0000](#) Включить RGB, цвет
-- [http://ip/cmd?command=rgb on ff0000 100 255 9](#) Включить RGB, цвет, скорость, яркость, динамический режим
-- [http://ip/cmd?command=rgb not](#) Переключить RGB
+- [http://ip/cmd?command=rgb on 50 ](#) Включить RGB на 50 секунд
 - [http://ip/cmd?command=rgb off](#) Выключить RGB
+- [http://ip/cmd?command=rgb off 50](#) Выключить RGB на 50 секунд
+- [http://ip/cmd?command=rgb not](#) Переключить RGB
+- [http://ip/cmd?command=rgb set ff0000](#) Включить RGB, цвет
+- [http://ip/cmd?command=rgb set ff0000 100 255 9](#) Включить RGB, цвет, скорость, яркость, динамический режим
 
 
 ## RF-TRANSMITTER
