@@ -10,7 +10,8 @@
  "configs": [
   "/config.live.json",
   "/lang/lang.{{lang}}.json",
-  "/modules.json"
+  "/modules.json",
+  "ws://{{ip}}:81/"
  ],
 "class":"col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6",
 "content": []
@@ -18,6 +19,7 @@
 ```
 
 ```"configs":```  - Конфигурационные файлы, их может быть любое количество. Их можно доставать на страницу используя такие ковычки {{}}, пример {{space}}
+
 
 ```"class":"col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6",``` - В большой белый блок можно добавлять свои классы, можно использовать классы bootstrap.
 
