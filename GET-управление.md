@@ -17,6 +17,7 @@
 - [http://ip/cmd?command=rgb not](#) Переключить RGB
 - [http://ip/cmd?command=rgb set ff0000](#) Включить RGB, цвет
 - [http://ip/cmd?command=rgb set ff0000 100 255 9](#) Включить RGB, цвет, скорость, яркость, динамический режим
+- [http://ip/cmd?command=rgb set - - 100 -](#) В таком случае вы измените только яркость на 100. Те параметры которые вы не хотите менять необходимо ставить -
 
 
 ## RF-TRANSMITTER
