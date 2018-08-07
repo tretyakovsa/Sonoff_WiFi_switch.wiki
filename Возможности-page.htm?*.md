@@ -11,7 +11,7 @@
   "/config.live.json",
   "/lang/lang.{{lang}}.json",
   "/modules.json",
-  "ws://{{ip}}:81/"
+  "socket {{ip}}:81/"
  ],
 "class":"col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6",
 "content": []
