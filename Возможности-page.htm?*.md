@@ -163,6 +163,8 @@
 ```
 ```"state": "1"``` 1 - включено, 0 - выключено. 
 
+В checkbox есть и 2 дизайнерских кнопки one или two, ```"design":"one"``` исходники: https://codepen.io/himalayasingh/pen/EdVzNL
+
 Здесь так же можно использовать ```"action": ""```
 
 
