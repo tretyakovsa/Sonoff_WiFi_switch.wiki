@@ -3,17 +3,13 @@
 ## Relay
 Примеры:
 - [http://ip/cmd?command=relay on 1](#) Включить реле под номером 1
-- [http://ip/cmd?command=relay on 1 60](#) Включить реле под номером 1 на 60 секунд
 - [http://ip/cmd?command=relay off 1](#) Выключить реле под номером 1
-- [http://ip/cmd?command=relay off 1 60 ](#) Выключить реле под номером 1 на 60 секунд
 - [http://ip/cmd?command=relay not 1](#) Переключить реле под номером 1
 
 ## RGB (WS2811/WS2812/NeoPixel LEDs.)
 Примеры:
 - [http://ip/cmd?command=rgb on](#) Включить RGB
-- [http://ip/cmd?command=rgb on 50 ](#) Включить RGB на 50 секунд
 - [http://ip/cmd?command=rgb off](#) Выключить RGB
-- [http://ip/cmd?command=rgb off 50](#) Выключить RGB на 50 секунд
 - [http://ip/cmd?command=rgb not](#) Переключить RGB
 - [http://ip/cmd?command=rgb set ff0000](#) Включить RGB, цвет
 - [http://ip/cmd?command=rgb set ff0000 100 255 9](#) Включить RGB, цвет, скорость, яркость, динамический режим
@@ -53,3 +49,15 @@
 ## Buzzer
 Примеры:
 - [http://ip/cmd?command=tone 35000 1000](#) частота, длительность работы в мс.
+
+## ПУЛЬСАЦИЯ 
+### (ВКЛЮЧИТЬ\ВЫКЛЮЧИТЬ, ВКЛЮЧИТЬ НА ОПРЕДЕЛЕННОЕ ВРЕМЯ)
+Примеры:
+- [http://ip/cmd?command=pulse on relay_3 400 400 9000](#) Включить, реле под номером 3(можно писать rgb обязательно через нижнее подчеркивание), включено мс, выключено мс, время работы в мс.
+- [http://ip/cmd?command=pulse on relay_3 400 400 10i](#) Включить, реле под номером 3, включено мс, выключено мс, сделать 10 импульсов.
+- [http://ip/cmd?command=pulse on relay_3 400 400 5s](#) Включить, реле под номером 3, включено мс, выключено мс, работать 5 секунд.
+- [http://ip/cmd?command=pulse on relay_3 400](#) Включить, реле под номером 3, включить на 400 мс. и выключить
+- [http://ip/cmd?command=pulse on relay_3 400 -](#) Включить, реле под номером 3, включить на 400 мс., постоянно переключать
+- [http://ip/cmd?command=pulse on relay_3 400 200](#) Включить, реле под номером 3, включить на 400 мс., выключить на 200 (постоянно переключать)
+- [http://ip/cmd?command=pulse off relay_3](#) Выключить пульсацию, реле под номером 3
+ 
