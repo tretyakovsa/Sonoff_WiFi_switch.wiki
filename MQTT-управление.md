@@ -35,5 +35,5 @@ MQTT управление рекомендуется использовать в
 
 `/IoTmanager/1824461-1458400/relay1/control`
 
-Отправив 1 реле включится, отправив 0 выключится.
+Отправив в Message 1 реле включится, отправив 0 выключится.
 ![](https://raw.githubusercontent.com/tretyakovsa/Sonoff_WiFi_switch/master/tutorial/mqtt/7.png)
