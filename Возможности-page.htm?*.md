@@ -235,7 +235,8 @@ _Все что находится вне content":[*] не меняется ди
 "type":"csv",
 "title":["text","text","text","input","input","text"],
 "state":"test.csv",
-"style":"width:100%;"
+"style":"width:100%;",
+"class":"btn btn-block btn-success"
 },
 ```
 ```"state": "test.csv",``` путь к csv файлу. Он должен быть примерно такого вида
