@@ -233,7 +233,7 @@ _Все что находится вне content":[*] не меняется ди
 ```json
 {
 "type":"csv",
-"title":["text","text","text","input","input","text"],
+"title":["checkbox","text","text","input","input","text"],
 "state":"test.csv",
 "style":"width:100%;",
 "class":"btn btn-block btn-success"
@@ -242,10 +242,10 @@ _Все что находится вне content":[*] не меняется ди
 ```"state": "test.csv",``` путь к csv файлу. Он должен быть примерно такого вида
 ```json
 123;435345;535343;6222;sdfsdf;653234
-wee;sdfsdf;dsffd3;fdfd;dfdsfs;dsffss
-sdf;er3333;fdsfsf;y5445;dfss;dsfsdf
+0;sdfsdf;dsffd3;fdfd;dfdsfs;dsffss
+1;er3333;fdsfsf;y5445;dfss;dsfsdf
 ```
-Обратите внимание на title. В нем мы указываем простые ячейки text и ячейки которые можно редактировать input
+Обратите внимание на title. В нем мы указываем простые ячейки text, ячейки которые можно редактировать input и чекбокс checkbox который может быть 1 или 0.
 
 
 ### Графики
