@@ -1,5 +1,5 @@
 
-# Новая документация: [https://documenter.getpostman.com/view/1428336/SzS2wnzS?version=latest](https://documenter.getpostman.com/view/1428336/SzS2wnzS?version=latest)
+# Новая документация: [https://documenter.getpostman.com/view/1428336/SzS2wnzS](https://documenter.getpostman.com/view/1428336/SzS2wnzS)
 
 ---
 
